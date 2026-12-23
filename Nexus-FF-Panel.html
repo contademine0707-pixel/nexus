@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexus FF Panel</title>
     <style>
-        /* CSS EMBUTIDO PARA FACILITAR A EDIÇÃO */
+        /* CSS EMBUTIDO */
         body {
             background-color: #0d0d0d;
             color: #fff;
@@ -53,7 +53,7 @@
 
         .hidden { display: none; }
         
-        input {
+        input, select {
             width: 90%;
             padding: 10px;
             background: #000;
@@ -93,7 +93,7 @@
     <!-- TELA INICIAL -->
     <div class="container" id="screen-home">
         <h1>NEXUS PANEL</h1>
-        <p style="text-align:center; color:#777;">v2.0 | TERMUX READY</p>
+        <p style="text-align:center; color:#777;">v2.1 | TERMUX READY</p>
         <button class="btn" onclick="showPlayer()">JOGADOR</button>
         <button class="btn btn-admin" onclick="showAdminLogin()">ADMIN</button>
     </div>
@@ -151,9 +151,9 @@
         function showPlayer() { showScreen('screen-player'); }
         function showAdminLogin() { showScreen('screen-admin-login'); }
 
-        // SENHA SIMPLES PARA O ADMIN
+        // SENHA ATUALIZADA PARA WMAN
         function checkAdmin() {
-            if(document.getElementById('adminPass').value === 'admin123') {
+            if(document.getElementById('adminPass').value === 'wman') {
                 loadAdminPanel();
                 showScreen('screen-admin');
             } else {
